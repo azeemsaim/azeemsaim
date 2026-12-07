@@ -2,7 +2,7 @@
 
 IT Support Engineer with hands-on Level 1/2 technical support experience and a strong interest in infrastructure, PowerShell automation, cloud technologies and defensive cybersecurity. Actively building and testing practical technical solutions through continuous learning and AI-assisted engineering.
 
-**Looking for:** IT Support, Service Desk, Desktop Support and junior Systems, Network or Security roles in Australia. · [LinkedIn](https://www.linkedin.com/in/azeemsaim/)
+My public projects focus on support diagnostics, networking, defensive security and safe use of local AI. Each project states what was tested and what was not. · [LinkedIn](https://www.linkedin.com/in/azeemsaim/)
 
 ## Featured projects
 
